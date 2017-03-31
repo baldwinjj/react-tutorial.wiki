@@ -107,6 +107,6 @@ const App = () => (
 export default App;
 ```
 
-This code imports React (which will be necessary for each file that contains a React component). Then it defines a function called _App_ which returns XML to describe the _App_ component. This is called a functional component in React, and it is one of several ways to define a React component. Finally, _App_ is exported which makes it available to be imported and rendered in `./src/index.js`. Try it out! Change the text in `App.js` to make it say something different. 
+This code imports React (which will be necessary for each file that contains a React component). Then it defines a function called _App_ which returns XML to describe the _App_ component. This is called a functional component in React, and it is one of several ways to define a React component. Finally, _App_ is exported which makes it available to be imported and rendered in `./src/index.js`. Try it out! Change the text in `App.js` to make it say something different. If you have your development server running, it should automatically reload the page when you save your changes.
 
 
