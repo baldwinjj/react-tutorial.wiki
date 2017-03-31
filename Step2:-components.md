@@ -144,4 +144,4 @@ const List = (props) => (
 export default List
 ```
 
-If run our app with `npm start` you should see all of our newly created components. They aren't pretty, but it works.
+If run our app with `npm start` and navigate to the localhost:8080 you should see all of our newly created components. They aren't pretty, but it works.
