@@ -1,6 +1,6 @@
 # React Tutorial
 
-This tutorial explains the basics of building a primitive React-Redux Application. The intended audience is developers that have a rudimentary understanding of the following technologies:
+This tutorial explains the basics of building a primitive React-Redux Application. We will be creating a simple TODO app. The intended audience is developers that have a rudimentary understanding of the following technologies:
 
 * The terminal (assumed OSx or Linux)
 * Git/Github
