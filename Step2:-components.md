@@ -61,12 +61,11 @@ Create a new file called `Input.js` in `./src/components`. This component will c
 ```
 import React from 'react'
 
+import React from 'react'
+
 const Input = () => (
   <form>
-    <label>
-      Add TODO: 
-      <input type="text" name="name"/>
-    </label>
+    <input type="text" name="name"/>
     <input type="submit" value="Submit" />
   </form>
 )
